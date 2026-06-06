@@ -1,0 +1,624 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+  list-style: none;
+  text-decoration: none;
+}
+
+/* -- start header -- */
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 5px 10%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+  background-color: #fff;
+}
+
+/* Adjust image dimensions */
+header > .menu > .menu_icons {
+  width: 40px;
+  display: none;
+  position: relative;
+  cursor: pointer;
+}
+
+header > .logo {
+  width: 100px;
+  position: relative;
+}
+
+header > .header_end {
+  position: relative;
+}
+
+header > .header_end > button > img {
+  width: 30px;
+}
+
+/* Set the global header dimensions */
+
+header > .menu {
+  width: 40%;
+}
+
+header > .menu > .links {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+header > .menu > .links > a {
+  color: #000;
+  text-transform: capitalize;
+  position: relative;
+  padding: 5px 0;
+}
+
+header > .menu > .links > a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0%;
+  height: 2px;
+  background-color: orange;
+}
+
+header > .menu > .links > a:hover::after {
+  width: 100%;
+  transition: 0.2s ease-out;
+}
+
+header > .header_end {
+  width: 40%;
+  display: flex;
+  align-items: center;
+  justify-content: end;
+  gap: 50px;
+}
+
+header > .header_end > button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background-color: rgb(226, 33, 33);
+  color: #fff;
+  font-size: 15px;
+  font-weight: bold;
+  font-family: "Aton", sans-serif;
+  text-transform: uppercase;
+  border: none;
+  outline: none;
+  border-radius: 50px;
+  padding: 5px 12px;
+  cursor: pointer;
+  transition: 0.2s ease-out;
+}
+
+header > .header_end > button:hover {
+  transform: scale(1.06);
+}
+
+header > .header_end > .join {
+  position: relative;
+  cursor: pointer;
+}
+
+header > .header_end > .join > .box {
+  width: 270px;
+  background-color: #fff;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+  position: absolute;
+  right: -30px;
+  top: 35px;
+  padding: 15px;
+  display: none;
+  flex-direction: column;
+  gap: 10px;
+  border-radius: 10px;
+}
+
+header > .header_end > .join > .box::after {
+  content: "";
+  position: absolute;
+  right: 30px;
+  top: -10px;
+  height: 20px;
+  width: 20px;
+  background-color: rgb(255, 255, 255);
+  transform: rotate(50deg);
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.2);
+  z-index: -1;
+}
+
+header > .header_end > .join > .box > button {
+  outline: none;
+  border: 2px solid orange;
+  padding: 5px 13px;
+  border-radius: 50px;
+  background-color: orange;
+  color: #fff;
+  font-size: 15px;
+  text-transform: uppercase;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+header > .header_end > .join > .box > button:last-child {
+  background-color: #fff;
+  color: orange;
+}
+
+header > .header_end > .join > .box > button:last-child:hover {
+  background-color: orange;
+  color: #fff;
+}
+
+header > .header_end > .join > .box > button:hover {
+  transition: 0.2s ease-out;
+  transform: scale(1.06);
+}
+
+header > .header_end > .join > .box > p {
+  font-size: 11px;
+  font-weight: 400;
+}
+
+/* Settings for phones and tablets */
+@media (max-width: 1024px) {
+  header > .menu > .menu_icons {
+    display: inline-block;
+    z-index: 999;
+  }
+
+  header > .menu > .links {
+    padding: 5px 20px;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: rgb(226, 33, 33);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    transition: 1s;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+  header > .menu > .links > a {
+    font-size: 20px;
+    color: white;
+  }
+}
+
+@media (max-width: 767px) {
+  header > .menu > .menu_icons {
+    width: 20px;
+  }
+
+  header > .logo {
+    width: 60px;
+    position: relative;
+  }
+
+  header > .header_end > button {
+    display: none;
+  }
+
+  header > .menu > .links > a {
+    font-size: 10px;
+    color: white;
+  }
+
+  header > .header_end > .join > .box {
+    width: 200px;
+  }
+
+  header > .header_end > .join > .box > button {
+    outline: none;
+    border: 2px solid orange;
+    padding: 3px 9px;
+    font-size: 12px;
+  }
+
+  header > .header_end > .join > .box > p {
+    font-size: 9px;
+  }
+}
+/* -- end header -- */
+
+/* -- start main -- */
+main {
+  background-image: url("./../images/img1.webp");
+  max-width: 100%;
+  height: 100vh;
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: end;
+  padding: 20px;
+}
+
+main > button {
+  background-color: rgb(226, 33, 33);
+  color: #fff;
+  font-size: 20px;
+  font-weight: bold;
+  font-family: "Anton", sans-serif;
+  border: none;
+  outline: none;
+  padding: 5px 12px;
+  text-transform: uppercase;
+  border-radius: 50px;
+  cursor: pointer;
+}
+
+main > button:hover {
+  transform: scale(1.06);
+  transition: 0.2s ease-out;
+}
+
+/* Settings for phones and tablets */
+@media (max-width: 767px) {
+  main > button {
+    font-size: 10px;
+    padding: 5px 12px;
+    border-radius: 50px;
+  }
+}
+/* -- main end -- */
+
+/* -- start category -- */
+.category {
+  background-color: #fff;
+  padding: 100px 10%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.category > h1 {
+  text-align: center;
+  font-size: 50px;
+  font-weight: bolder;
+  text-transform: uppercase;
+  font-family: "Aton", sans-serif;
+}
+
+.category > p {
+  font-size: 20px;
+  text-align: center;
+  text-transform: capitalize;
+  font-family: "Aton", sans-serif;
+}
+
+.category > .container {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  grid-template-rows: repeat(1, 1fr);
+  gap: 10px;
+}
+
+.category > .container > .box {
+  grid-column: span 2;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.category > .container > .box > img {
+  max-width: 100%;
+  border-radius: 10px;
+}
+
+.category > .container > .box > p {
+  font-size: 16px;
+  font-weight: bold;
+  font-family: "Aton", sans-serif;
+  text-transform: uppercase;
+}
+
+/* Settings for phones and tablets */
+@media (max-width: 767px) {
+  .category {
+    padding: 50px 10%;
+  }
+
+  .category > h1 {
+    font-size: 30px;
+  }
+
+  .category > p {
+    font-size: 16px;
+  }
+
+  .category > .container {
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: repeat(6, 1fr);
+  }
+
+  .category > .container > .box {
+    grid-column: span 6;
+    grid-row: span 2;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
+/* -- end category -- */
+
+/* -- start cover -- */
+
+.cover {
+  max-width: 100%;
+  padding: 30px 10%;
+  background-image: url(./../images/img8.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  grid-template-rows: repeat(1, 1fr);
+  gap: 10px;
+}
+
+.cover > .box {
+  grid-column: span 2;
+}
+
+.cover > .box > img {
+  width: 100%;
+  height: 100%;
+}
+
+.cover > .box:first-child,
+.cover > .box:last-child {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+.cover > .box:first-child > button,
+.cover > .box:last-child > button {
+  width: max-content;
+  padding: 5px 10px;
+  border-radius: 50px;
+  background-color: orange;
+  color: white;
+  text-transform: uppercase;
+  font-weight: bold;
+  outline: none;
+  border: none;
+  cursor: pointer;
+}
+
+.cover > .box:first-child > button:hover,
+.cover > .box:last-child > button:hover {
+  transform: scale(1.06);
+  transition: 0.5s ease-out;
+}
+
+/* Settings for phones and tablets */
+@media (max-width: 767px) {
+  .cover {
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: repeat(6, 1fr);
+    gap: 30px;
+  }
+
+  .cover > .box {
+    grid-column: span 6;
+    grid-row: span 2;
+  }
+}
+
+/* -- end cover */
+
+/* -- start faim -- */
+.faim {
+  padding: 100px 10%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+  background-color: #fff;
+}
+
+.faim > h1 {
+  text-align: center;
+  font-size: 50px;
+  font-weight: bolder;
+  text-transform: uppercase;
+  font-family: "Aton", sans-serif;
+}
+
+.faim > .container {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  grid-template-rows: repeat(1, 1fr);
+  gap: 10px;
+}
+
+.faim > .container > .box {
+  grid-column: span 2;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 10px;
+  background-color: #eeeaea;
+  border-radius: 10px;
+}
+
+.faim > .container > .box > img {
+  height: 100%;
+  width: 100%;
+}
+
+.faim > .container > .box > p {
+  font-size: 20px;
+  font-weight: bolder;
+  text-transform: uppercase;
+  font-family: "Aton", sans-serif;
+}
+
+/* Settings for phones and tablets */
+@media (min-width: 768px) and (max-width: 1024px) {
+  .faim > h1 {
+    font-size: 45px;
+  }
+  .faim > .container > .box > p {
+    font-size: 15px;
+  }
+}
+@media (max-width: 767px) {
+  .faim {
+    padding: 50px 10%;
+  }
+
+  .faim > h1 {
+    font-size: 30px;
+  }
+
+  .faim > .container {
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    grid-template-rows: repeat(8, 1fr);
+    gap: 30px;
+  }
+
+  .faim > .container > .box {
+    grid-column: span 8;
+    grid-row: span 2;
+  }
+}
+
+/* -- end faim -- */
+
+/* -- start footer -- */
+
+footer {
+  background-color: #000;
+  padding: 20px 10%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+footer > .p1 {
+  color: white;
+  font-size: 20px;
+}
+
+footer > .social {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+footer > .social > a {
+  color: white;
+  font-size: 20px;
+}
+
+footer > .social > a:hover {
+  transform: scale(1.5);
+  color: orange;
+  transition: 0.5s ease-out;
+}
+
+footer > .p2 {
+  color: white;
+  font-size: 20px;
+}
+
+footer > .store {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+footer > .store > img {
+  width: 200px;
+  border: 2.5px solid white;
+}
+
+footer > .container {
+  padding: 40px 0;
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  grid-template-rows: repeat(1, 1fr);
+  gap: 10px;
+  border-top: 2px solid white;
+  border-bottom: 4px solid white;
+}
+
+footer > .container > .box {
+  grid-column: span 2;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+footer > .container > .box > h3,
+footer > .container > .box > p {
+  color: white;
+}
+
+footer > .p3 {
+  font-size: 20px;
+  color: white;
+  text-align: center;
+}
+
+footer > .p4 {
+  font-size: 10px;
+  color: rgb(205, 198, 198);
+  text-align: center;
+}
+
+/* Settings for phones and tablets */
+@media (min-width: 768px) and (max-width: 1024px) {
+  footer > .p3 {
+    font-size: 15px;
+    color: white;
+    text-align: center;
+  }
+}
+
+@media (max-width: 768px) {
+  footer > .store > img {
+    width: 100px;
+    border: 2.5px solid white;
+  }
+
+  footer > .container {
+    padding: 20px 0;
+  }
+
+  footer > .container > .box {
+    grid-column: span 4;
+  }
+
+  footer > .p3 {
+    font-size: 12px;
+    color: white;
+    text-align: center;
+  }
+}
